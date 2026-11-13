@@ -1,0 +1,22 @@
+intervention_id,type,latitude,longitude,date_built,status,mock_image_url
+BHU-WS-001,Check Dam,17.5512,73.8524,2023-01-15,Completed,https://placehold.co/600x400/2b6cb0/ffffff?text=Check+Dam+001
+BHU-WS-002,Farm Pond,17.5534,73.8541,2023-02-10,Completed,https://placehold.co/600x400/2b6cb0/ffffff?text=Farm+Pond+002
+BHU-WS-003,Check Dam,17.5498,73.8511,2023-03-22,Completed,https://placehold.co/600x400/2b6cb0/ffffff?text=Check+Dam+003
+BHU-WS-004,Percolation Tank,17.5551,73.8562,2023-04-05,Completed,https://placehold.co/600x400/2b6cb0/ffffff?text=Percolation+Tank+004
+BHU-WS-005,Afforestation,17.5582,73.8539,2022-11-18,Completed,https://placehold.co/600x400/2f855a/ffffff?text=Afforestation+005
+BHU-WS-006,Gully Plug,17.5481,73.8499,2023-05-14,Completed,https://placehold.co/600x400/2b6cb0/ffffff?text=Gully+Plug+006
+BHU-WS-007,Check Dam,17.5467,73.8483,2023-06-30,Under Construction,https://placehold.co/600x400/d69e2e/ffffff?text=Check+Dam+007
+BHU-WS-008,Farm Pond,17.5568,73.8575,2023-08-12,Completed,https://placehold.co/600x400/2b6cb0/ffffff?text=Farm+Pond+008
+BHU-WS-009,Contour Trench,17.561,73.8518,2022-10-04,Completed,https://placehold.co/600x400/2f855a/ffffff?text=Contour+Trench+009
+BHU-WS-010,Check Dam,17.5449,73.8471,2023-09-19,Needs Maintenance,https://placehold.co/600x400/e53e3e/ffffff?text=Check+Dam+010
+BHU-WS-011,Afforestation,17.5595,73.855,2023-07-21,Completed,https://placehold.co/600x400/2f855a/ffffff?text=Afforestation+011
+BHU-WS-012,Percolation Tank,17.5521,73.8532,2024-01-10,Proposed,https://placehold.co/600x400/718096/ffffff?text=Percolation+Tank+012
+BHU-WS-013,Check Dam,17.575,73.832,2023-02-14,Completed,https://placehold.co/600x400/e53e3e/ffffff?text=Check+Dam+013+INVALID
+BHU-WS-014,Farm Pond,17.5785,73.8345,2023-05-18,Completed,https://placehold.co/600x400/e53e3e/ffffff?text=Farm+Pond+014+INVALID
+BHU-WS-015,Check Dam,17.5712,73.829,2023-08-25,Completed,https://placehold.co/600x400/e53e3e/ffffff?text=Check+Dam+015+INVALID
+BHU-WS-016,Farm Pond,17.581,73.838,2023-11-02,Completed,https://placehold.co/600x400/e53e3e/ffffff?text=Farm+Pond+016+INVALID
+BHU-WS-017,Check Dam,17.5695,73.8275,2024-02-19,Under Construction,https://placehold.co/600x400/e53e3e/ffffff?text=Check+Dam+017+INVALID
+BHU-WS-018,Percolation Tank,17.583,73.841,2023-06-11,Proposed,https://placehold.co/600x400/e53e3e/ffffff?text=Percolation+Tank+018+INVALID
+BHU-WS-019,Check Dam,17.5735,73.8305,2023-10-15,Completed,https://placehold.co/600x400/e53e3e/ffffff?text=Check+Dam+019+INVALID
+BHU-WS-020,Farm Pond,17.5852,73.8432,2024-03-01,Completed,https://placehold.co/600x400/e53e3e/ffffff?text=Farm+Pond+020+INVALID
+
